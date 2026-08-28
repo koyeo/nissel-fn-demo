@@ -1,0 +1,6 @@
+{
+  "name": "nissel-fn-demo",
+  "private": true,
+  "type": "module",
+  "dependencies": { "nanoid": "^5.0.9" }
+}
